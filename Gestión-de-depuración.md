@@ -1,4 +1,4 @@
-# Gestión de código
+# Gestión del código fuente
 ## Gestión de repositorio
 ### Finalidad del repositorio
 Decide-Europa-Postproc es un fork del repositorio Decide-Europa que tiene como finalidad principal desarrollar un incremento de funcionalidad sobre el subsistema de postprocesado. Para esto será necesario hacer una selección personal de funcionalidades y coordinarse con el resto de grupos.
@@ -41,3 +41,9 @@ Se ha implementado la ley d'Hondt en todos los tipos de votaciones que lo permit
 
 ### Semántica de los commits
 Todos los commits deben afectar unicamente a una funcionalidad concreta de una rama en particular. Queda explícitamente prohibido hacer commit de una funcionalidad fuera de su rama correspondiente.
+
+# Gestión de la construcción e integración continua
+# Gestión de liberaciones, despliegue y entregas
+# Mapa de herramientas
+# Ejercicio de propuesta de cambio
+# Conclusiones y trabajo futuro
