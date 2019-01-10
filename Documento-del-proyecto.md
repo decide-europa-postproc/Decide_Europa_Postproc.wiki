@@ -1,11 +1,5 @@
-# Decide-Europa-Postprocesado
-## Grupo 1
-## ID de opera: 136
-## Miembros del grupo
-* Castillo Delgado, Javier: 5
-* García Barco, Pablo: 1
-* Macho Becerra, Manuel: 5
-* Pumar Jiménez, Alberto: 2
-## Enlaces de interés
-* [Repositorio de código](https://github.com/decide-europa-postproc/Decide_Europa_Postproc)
-* [Sistema desplegado](https://decide-europa-postproc.herokuapp.com/)
+## Resumen
+## Introducción y contexto
+## Descripción del sistema
+## Planificación del proyecto
+## Entorno de desarrollo
