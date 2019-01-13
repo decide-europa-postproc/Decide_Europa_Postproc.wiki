@@ -23,11 +23,10 @@ El formato utilizado en los mensajes de los commits será una versión simplific
 ```
 Siendo cada uno de estos campos:
 * **Type:** grupo de cambios al que pertenece el commit. Puede ser de varios tipos:
-  - **Fix:** corrección de un error.
-  - **Feature:** nueva funcionalidad en el sistema.
+  - **Fix:** corrección de un error. [Ejemplo](https://github.com/decide-europa-postproc/Decide_Europa_Postproc/commit/227c4eafc8faafe11aab46f68496debd6ee8b65e)
+  - **Feature:** nueva funcionalidad en el sistema o refactorización de código. [Ejemplo](https://github.com/decide-europa-postproc/Decide_Europa_Postproc/commit/28ab955c0e443d161bb091193069928b995619fc)`
   - **Doc:** cambios en la documentación.
-  - **Refactor:** refactorización de código.
-  - **Test:** creación o actualización de tests.
+  - **Test:** creación o actualización de tests. [Ejemplo](https://github.com/decide-europa-postproc/Decide_Europa_Postproc/commit/004ae2e7e2c884ca05c3f139560ffb00f7705ecf)
 * **Subject:** asunto concreto del commit. Se debe utilizar el participio.
 * **Issue:** campo opcional. Incidencia a la que hace referencia.
 * **Body:** descripción del contenido del commit. Formato libre. Se debe utilizar la tercera persona en pretérito perfecto.
