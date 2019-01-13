@@ -4,7 +4,7 @@ En este repositorio se ha tratado de implementar nuevas funciones de postprocesa
 Más allá de cambios referentes al sistema de votación se ha hecho uso de sistemas para la automatización de pruebas (Travis CI), para la automatización del despliegue (Heroku) y para la automatización de la entrega (Travis CI)
 
 ## Introducción y contexto
-
+El módulo de postprocesado toma los datos proporcionados por el sistema decide para darle un valor real, puesto que en las votaciones suele ser necesario que los datos pasen por un proceso de transformación para obtener datos significantes, por ejemplo para trasladar un número de votos a una cantidad mucho menor de escaños. Es por esto que el módulo tiene mucha relevancia en el sistema de decide.
 
 ## Descripción del sistema
 Los cambios realizados sobre el módulo de postprocesado son los siguientes
