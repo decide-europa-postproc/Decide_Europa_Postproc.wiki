@@ -24,4 +24,5 @@ Además de estos cambios se ha añadido las diferentes automatizaciones (Pruebas
 ## Entorno de desarrollo
 El entorno de desarrollo se ha dejado a libre elección pues por motivos diferentes no era posible estandarizar uno común.
 * Javier Castillo y Manuel Macho han utilizado Sublime Text para el desarrollo.
-* 
+* Alberto Pumar ha utilizado Visual Studio Code.
+
