@@ -3,7 +3,7 @@
 ## ID de opera: 136
 ## Miembros del grupo
 * Castillo Delgado, Javier: 5
-* García Barco, Pablo: 1
+* García Barco, Pablo: 2
 * Macho Becerra, Manuel: 5
 * Pumar Jiménez, Alberto: 3
 ## Enlaces de interés
