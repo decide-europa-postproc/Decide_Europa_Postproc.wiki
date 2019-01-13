@@ -9,3 +9,4 @@
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/decide-europa-postproc/Decide_Europa_Postproc)
 * [Sistema desplegado](https://decide-europa-postproc.herokuapp.com/)
+* [Sistema de automatización de pruebas](https://travis-ci.com/decide-europa-postproc/Decide_Europa_Postproc)
