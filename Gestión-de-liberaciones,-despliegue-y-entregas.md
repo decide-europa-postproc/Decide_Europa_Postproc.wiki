@@ -1,7 +1,5 @@
 ## Licencia
-Se decidió por consenso que era correcto dejar la licencia heredada del proyecto
-Decide, AGPL-3.0. Esto se debió principalmente a la conveniencia de los propios términos de la
-licencia y a la falta de tiempo para buscar una compatible
+La licencia a la que se sometido el sistema es AGPL-3.0.
 
 ## Automatización de pruebas
 Para la liberación, despliegue y entrega del sistema es necesario pasar por las pruebas definidas. Estas pruebas se ejecutan automáticamente al hacer push al repositorio gracias a [Travis CI](https://travis-ci.com/decide-europa-postproc/Decide_Europa_Postproc).
