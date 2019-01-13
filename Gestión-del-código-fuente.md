@@ -41,9 +41,3 @@ Se ha implementado la ley d'Hondt en todos los tipos de votaciones que lo permit
 
 ### Semántica de los commits
 Todos los commits deben afectar unicamente a una funcionalidad concreta de una rama en particular. Queda explícitamente prohibido hacer commit de una funcionalidad fuera de su rama correspondiente.
-
-# Gestión de la construcción e integración continua
-# Gestión de liberaciones, despliegue y entregas
-# Mapa de herramientas
-# Ejercicio de propuesta de cambio
-# Conclusiones y trabajo futuro
