@@ -1,4 +1,3 @@
-# Gestión de incidencias
 ## Formato de incidencias
 Existen incidencias de dos tipos, utilizando para ambas la plantilla estándar que ofrece Github:
 * **Feature request:** petición de una característica para añadir al proyecto.
