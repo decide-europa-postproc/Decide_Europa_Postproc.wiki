@@ -8,10 +8,8 @@
 
 4. [Gestión de código fuente](Gestión-del-código-fuente)
 
-5. [Gestión de la construcción e integración continua](Gestión-de-la-construcción-e-integración-continua)
+5. [Gestión de liberaciones, despliegue y entregas](Gestión-de-liberaciones,-despliegue-y-entregas)
 
-6. [Gestión de liberaciones, despliegue y entregas](Gestión-de-liberaciones,-despliegue-y-entregas)
+6. [Mapa de herramientas](Mapa-de-herramientas)
 
-7. [Mapa de herramientas](Mapa-de-herramientas)
-
-8. [Ejercicio de propuesta de cambio](Ejercicio-de-propuesta-de-cambio)
+7. [Ejercicio de propuesta de cambio](Ejercicio-de-propuesta-de-cambio)
