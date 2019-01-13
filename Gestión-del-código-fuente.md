@@ -40,3 +40,8 @@ Se ha implementado la ley d'Hondt en todos los tipos de votaciones que lo permit
 
 ### Semántica de los commits
 Todos los commits deben afectar unicamente a una funcionalidad concreta de una rama en particular. Queda explícitamente prohibido hacer commit de una funcionalidad fuera de su rama correspondiente.
+
+# Gestión de la integración continua
+
+## Automatización de pruebas
+Para terminar de implementar la integración continua del sistema es necesario pasar por las pruebas definidas. Estas pruebas se ejecutan automáticamente al hacer push al repositorio gracias a Travis CI.
