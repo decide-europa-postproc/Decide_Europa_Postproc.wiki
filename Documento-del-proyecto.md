@@ -5,7 +5,133 @@ Más allá de cambios referentes al sistema de votación se ha hecho uso de sist
 
 ## Introducción y contexto
 
+
 ## Descripción del sistema
+Los cambios realizados sobre el módulo de postprocesado son los siguientes
+### Ley d'Hondt
+Se ha implementado un método de repartición de escaños que funciona de la siguiente forma:
+1. Se introducen los datos de la votación y los escaños a repartir
+```
+{
+            "type": "DHONDT",
+            "seats": "8",
+            "options": [
+                { "option": "Option 1", "number": 1, "votes": 5 },
+                { "option": "Option 2", "number": 2, "votes": 0 },
+                { "option": "Option 3", "number": 3, "votes": 3 },
+                { "option": "Option 4", "number": 4, "votes": 2 },
+                { "option": "Option 5", "number": 5, "votes": 5 },
+                { "option": "Option 6", "number": 6, "votes": 1 },
+            ]
+        }
+```
+2. El sistema devuelve los resultados ordenados por número de escaños
+```
+[
+            { "option": "Option 1", "number": 1, "votes": 5, "seats": 3 },
+            { "option": "Option 5", "number": 5, "votes": 5, "seats": 3 },
+            { "option": "Option 3", "number": 3, "votes": 3, "seats": 1 },
+            { "option": "Option 4", "number": 4, "votes": 2, "seats": 1 },
+            { "option": "Option 2", "number": 2, "votes": 0, "seats": 0 },
+            { "option": "Option 6", "number": 6, "votes": 1, "seats": 0 },
+        ]
+```
+### Método de Sainte-Laguë
+Es un método de repartición de escaños parecido a la ley d'Hondt y funciona de la siguiente forma
+1. Introducir datos y número de escaños
+```
+ {
+            "type": "SAINTELAGUE",
+            "seats": "20",
+            "options": [
+                { "option": "Option 1", "number": 1, "votes": 5 },
+                { "option": "Option 2", "number": 2, "votes": 0 },
+                { "option": "Option 3", "number": 3, "votes": 3 },
+                { "option": "Option 4", "number": 4, "votes": 2 },
+                { "option": "Option 5", "number": 5, "votes": 5 },
+                { "option": "Option 6", "number": 6, "votes": 1 },
+            ]
+        }
+```
+2. El sistema devuelve los resultados ordenados por número de escaños
+```
+[
+            { "option": "Option 1", "number": 1, "votes": 5, "seats": 6 },
+            { "option": "Option 5", "number": 5, "votes": 5, "seats": 6 },
+            { "option": "Option 3", "number": 3, "votes": 3, "seats": 4 },
+            { "option": "Option 4", "number": 4, "votes": 2, "seats": 3 },
+            { "option": "Option 6", "number": 6, "votes": 1, "seats": 1 },
+            { "option": "Option 2", "number": 2, "votes": 0, "seats": 0 },
+        ]
+```
+
+### Soporte para votaciones multipregunta
+1. Se introducen los valores correspondientes a las diferentes preguntas
+```
+{
+            'type': 'MULTI',
+            'questions': [
+                [
+                    { 'option': 'Option 1', 'number': 1, 'votes': 5 },
+                    { 'option': 'Option 2', 'number': 2, 'votes': 0 },
+                    { 'option': 'Option 3', 'number': 3, 'votes': 3 }
+                ],
+                [
+                    { 'option': 'Option 1', 'number': 1, 'votes': 1 },
+                    { 'option': 'Option 2', 'number': 2, 'votes': 2 },
+                    { 'option': 'Option 3', 'number': 3, 'votes': 3 },
+                    { 'option': 'Option 4', 'number': 4, 'votes': 2 }
+                ],
+            ]
+        }
+```
+2. Devuelve los resultados de cada pregunta ordenados por número de votos
+```
+[
+            [
+                    { 'option': 'Option 1', 'number': 1, 'votes': 5, 'postproc': 5 },
+                    { 'option': 'Option 3', 'number': 3, 'votes': 3, 'postproc': 3 },
+                    { 'option': 'Option 2', 'number': 2, 'votes': 0, 'postproc': 0 }
+                ],
+                [
+                    { 'option': 'Option 3', 'number': 3, 'votes': 3, 'postproc': 3 },
+                    { 'option': 'Option 2', 'number': 2, 'votes': 2, 'postproc': 2 },
+                    { 'option': 'Option 4', 'number': 4, 'votes': 2, 'postproc': 2 },
+                    { 'option': 'Option 1', 'number': 1, 'votes': 1, 'postproc': 1 }
+                ],
+        ]
+```
+### Votaciones con paridad
+Se trata de un sistema que aplica la ley d'Hondt o el método de Sainte-Laguë teniendo en cuentaque cada una de las opciones un número de grupo al que pertenecen. A la hora de hacer la asignación de escaños, se entienden los resultados como varias votaciones diferentes divididas en grupos, por lo que se le asigna una fracción de escaños correspondiente a cada uno.
+1. Introducción de datos
+```
+{
+            "type": "SAINTELAGUE",
+            "groups": "True",	
+            "seats": "20",
+            "options": [
+                { "option": "Option 1", "number": 1, "votes": 5, "group":"g1" },
+                { "option": "Option 2", "number": 2, "votes": 0, "group":"g2" },
+                { "option": "Option 3", "number": 3, "votes": 3, "group":"g2" },
+                { "option": "Option 4", "number": 4, "votes": 2 },
+                { "option": "Option 5", "number": 5, "votes": 5 },
+                { "option": "Option 6", "number": 6, "votes": 1, "group":"g1" }
+            ]
+        }
+```
+2. El sistema devuelve:
+```
+[
+       {'option': 'Option 3', 'number': 3, 'votes': 3, 'group': 'g2', 'seats': 6}, 
+       {'option': 'Option 1', 'number': 1, 'votes': 5, 'group': 'g1', 'seats': 5},
+       {'option': 'Option 5', 'number': 5, 'votes': 5, 'seats': 4}, 
+       {'option': 'Option 4', 'number': 4, 'votes': 2, 'seats': 2}, 
+       {'option': 'Option 6', 'number': 6, 'votes': 1, 'group': 'g1', 'seats': 1},
+       {'option': 'Option 2', 'number': 2, 'votes': 0, 'group': 'g2', 'seats': 
+]  
+```
+
+Además de estos cambios se ha implementado la automatización de pruebas, de despliegue y de lanzamiento de releases.
 
 ## Planificación del proyecto
 La organización de los cambios realizados al subsistema desarrollado se han dividido conforme a las milestones:
