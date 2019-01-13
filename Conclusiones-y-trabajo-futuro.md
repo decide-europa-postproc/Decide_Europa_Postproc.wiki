@@ -1,4 +1,4 @@
-Gracias a la gestión de este subsistema se han llegado a las siguientes conclusiones:
+Gracias a la gestión de este subsistema se han llegado a las siguientes conclusiones principalmente:
 * La importancia de la automatización para evitar tener que realizar tareas repetitivas.
 * La necesidad de un buena definición de la gestión de incidencias para poder aplicarla de manera más efectiva.
 * La definición de formatos cumple un rol fundamental. Principalmente, para la rápida identificación de problemas relativos a los commits o a las incidencias.
