@@ -1,9 +1,9 @@
 [Home](Home)
 
-[Documentación](Documento de proyecto)
+[Documentación](Documento_del_proyecto)
 
-[Gestión de incidencias](Gestión de incidencias)
+[Gestión de incidencias](Gestión_de_incidencias)
 
-[Gestión de depuración](Gestión de depuración)
+[Gestión de depuración](Gestión_de_depuración)
 
-[Gestión de código fuente](Gestión del código fuente)
+[Gestión de código fuente](Gestión_del_código_fuente)
