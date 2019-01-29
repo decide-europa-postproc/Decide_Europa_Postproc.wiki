@@ -130,6 +130,62 @@ Se trata de un sistema que aplica la ley d'Hondt o el método de Sainte-Laguë t
        {'option': 'Option 2', 'number': 2, 'votes': 0, 'group': 'g2', 'seats': 
 ]  
 ```
+### Método Danish
+Es un método de repartición de escaños parecido a la ley d'Hondt y funciona de la siguiente forma
+1. Introducir datos y número de escaños
+```
+ {
+            "type": "DANISH",
+            "seats": "8",
+            "options": [
+                { "option": "Option 1", "number": 1, "votes": 5 },
+                { "option": "Option 2", "number": 2, "votes": 0 },
+                { "option": "Option 3", "number": 3, "votes": 3 },
+                { "option": "Option 4", "number": 4, "votes": 2 },
+                { "option": "Option 5", "number": 5, "votes": 5 },
+                { "option": "Option 6", "number": 6, "votes": 1 },
+            ]
+        }
+```
+2. El sistema devuelve los resultados ordenados por número de escaños
+```
+[
+            { "option": "Option 1", "number": 1, "votes": 5, "seats": 2 },
+            { "option": "Option 3", "number": 3, "votes": 3, "seats": 2 },
+            { "option": "Option 5", "number": 5, "votes": 5, "seats": 2 },
+            { "option": "Option 4", "number": 4, "votes": 2, "seats": 1 },
+            { "option": "Option 6", "number": 6, "votes": 1, "seats": 1 },
+            { "option": "Option 2", "number": 2, "votes": 0, "seats": 0 },
+        ]
+```
+### Método Imperiali
+Es un método de repartición de escaños parecido a la ley d'Hondt y funciona de la siguiente forma
+1. Introducir datos y número de escaños
+```
+ {
+            "type": "IMPERIALI",
+            "seats": "10",
+            "options": [
+                { "option": "Option 1", "number": 1, "votes": 15 },
+                { "option": "Option 2", "number": 2, "votes": 1 },
+                { "option": "Option 3", "number": 3, "votes": 23 },
+                { "option": "Option 4", "number": 4, "votes": 12 },
+                { "option": "Option 5", "number": 5, "votes": 7 },
+                { "option": "Option 6", "number": 6, "votes": 5 },
+            ]
+        }
+```
+2. El sistema devuelve los resultados ordenados por número de escaños
+```
+[
+            { "option": "Option 3", "number": 3, "votes": 23, "seats": 4 },
+            { "option": "Option 1", "number": 1, "votes": 15, "seats": 2 },
+            { "option": "Option 4", "number": 4, "votes": 12, "seats": 2 },
+            { "option": "Option 5", "number": 5, "votes": 7, "seats": 1 },
+            { "option": "Option 6", "number": 6, "votes": 5, "seats": 1 },
+            { "option": "Option 2", "number": 2, "votes": 1, "seats": 0 },
+        ]
+```
 
 Además de estos cambios se ha implementado la automatización de pruebas, de despliegue y de lanzamiento de releases.
 
@@ -147,8 +203,16 @@ En este milestone se ha realizado un análisis general del proyecto y de los pos
 4. **Votaciones con paridad** implementado por Javier Castillo y Manuel Macho.
 
 Además de estos cambios se ha añadido las diferentes automatizaciones (Pruebas, despliegue, etc.) implementadas por Manuel Macho
+
+### Milestone 4
+1. **Despliegue mediante Docker** implementado por Alberto Pumar.
+2. **Creación de una máquina virtual para despliegue** implementado por Pablo García.
+3. **Método Imperiali** implementado por Alberto Pumar.
+4. **Método Danish** implementado por Pablo García.
+5. **Cambios en la documentación** implementado por Pablo García y Alberto Pumar.
+
 ## Entorno de desarrollo
 El entorno de desarrollo se ha dejado a libre elección pues por motivos diferentes no era posible estandarizar uno común.
-* Javier Castillo y Manuel Macho han utilizado Sublime Text para el desarrollo.
+* Javier Castillo, Pablo García y Manuel Macho han utilizado Sublime Text para el desarrollo.
 * Alberto Pumar ha utilizado Visual Studio Code.
 
