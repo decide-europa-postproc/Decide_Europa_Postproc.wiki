@@ -10,9 +10,11 @@ En este repositorio se crearán ramas por funcionalidad, pudiendo estas ser subd
 
 Toda rama que se cree en este repositorio deberá ser con el consentimiento de todo el equipo de proyecto, habiéndose decidido previamente que la funcionalidad es suficiente como para subdividirse.
 ### Cierre de ramas
-En este repositorio se cerrará una rama cuando se considere por consenso que una funcionalidad está completamente implementada y probada. El encargado de hacer el merge con master es el jefe de proyecto, previa integración con la rama realizada por el encargado de la funcionalidad.
+El cierre de rama viene vinculado con el cierre de incidencias puesto que se creará siempre una rama por funcionalidad y al cerrar esta a través de un `pull-request` quedará por lo tanto cerrada la funcionalidad.
 
-Toda rama que se cierre en este repositorio deberá ser con el consentimiento de todo el equipo de proyecto, habiendo validado todos los colaboradores que no existen conflictos que no se puedan arreglar.
+Una rama quedará cerrada cuando se haya unido al `master` a través de un `pull-request`. Este `pull-request` tendrá que ser validado por una persona diferente a la que implementó la solución.
+
+[Ver con más detalle en Gestión de incidencias](https://github.com/decide-europa-postproc/Decide_Europa_Postproc/wiki/Gesti%C3%B3n-de-incidencias)
 ## Gestión de commits
 ### Formato de los commits
 El formato utilizado en los mensajes de los commits será una versión simplificada de los utilizados en Karma-Runner 3.0:
