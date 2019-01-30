@@ -20,7 +20,7 @@ git merge master
 ```
 6. Crear el `pull-request` de nuestra rama al master
 7. Se comprueba que no haya dado ningún error _Travis._
-8. Se comprueba que se haya desplegado en _Heroku._
-9. Se comprueba que se haya lanzado la release.
-10. Un miembro del equipo diferente al desarrollador de la funcionalidad acepta el `pull-request`
-10. Tras esto se procede al `pull-request` a decide-europa.
+8. Un miembro del equipo diferente al desarrollador de la funcionalidad acepta el `pull-request`
+9. Se comprueba que se haya desplegado en _Heroku._
+10. Se comprueba que se haya lanzado la release.
+11. Tras esto se procede al `pull-request` a decide-europa.
