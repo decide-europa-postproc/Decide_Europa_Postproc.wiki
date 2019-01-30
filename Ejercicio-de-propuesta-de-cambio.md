@@ -18,12 +18,9 @@ git push
 ```
 git merge master
 ```
-6. El Jefe de proyecto se encargará de añadir los cambios de la nueva rama al master.
-```
-git checkout master
-git merge <nombre_rama>
-```
+6. Crear el `pull-request` de nuestra rama al master
 7. Se comprueba que no haya dado ningún error _Travis._
 8. Se comprueba que se haya desplegado en _Heroku._
 9. Se comprueba que se haya lanzado la release.
-10. Tras esto se procede al Pull Request a decide-europa.
+10. Un miembro del equipo diferente al desarrollador de la funcionalidad acepta el `pull-request`
+10. Tras esto se procede al `pull-request` a decide-europa.
