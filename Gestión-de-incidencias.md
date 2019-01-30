@@ -23,4 +23,8 @@ Se considerará aceptable crear una incidencia en los siguientes casos:
 ## Asignación de incidencias
 Las incidencias de características se asignarán por consenso al comienzo del proyecto antes de empezar la construcción del código. Por otro lado, las incidencias relativas a fallos se le asignarán al encargado de la funcionalidad más cercana a la semántica del fallo. En el caso de que ningún colaborador tenga una funcionalidad asignada cercana al fallo se asignará de manera arbitraria por consenso.   
 ## Cierre de incidencias
-La incidencia se considera cerrada cuando existe un commit en el que se especifica explícitamente que la incidencia queda solucionada y el que la abrió y un tercero (cualquier colaborador del proyecto) están de acuerdo.
+Para cerrar una incidencia usaremos los denominados `pull-request`. Una incidencia quedará cerrada cuando se haya unido al `master` a través de un `pull-request`. Este `pull-request` tendrá que ser validado por una persona diferente a la que implementó la solución.
+
+Para evitar que la persona que revisa el proyeco tega que resolver posibles conflictos derivados con el `merge` de la rama al `master`, previo al `pull-reques` se realizará un `merge` con el `master` y se hará un `push` a la rama.
+
+Usarémos los [keywords](https://help.github.com/articles/closing-issues-using-keywords/) de github para cerrar automáticamente el `issue` una vez aceptado el `pull-request`.
